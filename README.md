@@ -264,27 +264,43 @@ A personal portfolio website showcasing my skills, projects, experience, and dev
 ---
 
 
+
 <!-- ===================== GITHUB ANALYTICS ===================== -->
 
-## 📊 GitHub Analytics
+## 📊 GitHub Activity Dashboard
 
 <div align="center">
 
-<!-- GitHub Streak -->
-<img width="65%" src="https://streak-stats.demolab.com/?user=rohit-hazra&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE" alt="GitHub Streak Stats"/>
-
-<br/><br/>
-
-<!-- GitHub Contribution Calendar -->
-<img width="95%" src="https://ghchart.rshah.org/22D3EE/rohit-hazra" alt="GitHub Contribution Calendar"/>
-
-<br/><br/>
-
+<!-- CONTRIBUTION OVERVIEW -->
 <a href="https://github.com/rohit-hazra">
-  <img src="https://img.shields.io/badge/View_Full_GitHub_Activity-181717?style=for-the-badge&logo=github&logoColor=white"/>
+<img width="100%"
+src="https://github-readme-activity-graph.vercel.app/graph?username=rohit-hazra&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity"
+alt="Contribution Activity Graph"/>
 </a>
 
+<br/><br/>
+
+<!-- CONTRIBUTION STREAK -->
+<img width="49%"
+src="https://streak-stats.demolab.com?user=rohit-hazra&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE"
+alt="GitHub Streak"/>
+
+<!-- TOP LANGUAGES -->
+<img width="49%"
+src="https://github-readme-stats.vercel.app/api/top-langs/?username=rohit-hazra&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=22D3EE"
+alt="Top Languages"/>
+
+<br/><br/>
+
+<!-- CONTRIBUTION CALENDAR -->
+<img width="100%"
+src="https://ghchart.rshah.org/7C3AED/rohit-hazra"
+alt="GitHub Contribution Calendar"/>
+
 </div>
+
+---
+
 
 
 ---
