@@ -263,19 +263,29 @@ A personal portfolio website showcasing my skills, projects, experience, and dev
 
 ---
 
+
 <!-- ===================== GITHUB ANALYTICS ===================== -->
 
 ## 📊 GitHub Analytics
 
 <div align="center">
 
-<img width="65%" src="https://streak-stats.demolab.com?user=rohit-hazra&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE" alt="GitHub Streak Stats"/>
+<!-- GitHub Streak -->
+<img width="65%" src="https://streak-stats.demolab.com/?user=rohit-hazra&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE" alt="GitHub Streak Stats"/>
 
 <br/><br/>
 
-<img width="95%" src="https://github-readme-activity-graph.vercel.app/graph?username=rohit-hazra&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&hide_border=true" alt="GitHub Contribution Graph"/>
+<!-- GitHub Contribution Calendar -->
+<img width="95%" src="https://ghchart.rshah.org/22D3EE/rohit-hazra" alt="GitHub Contribution Calendar"/>
+
+<br/><br/>
+
+<a href="https://github.com/rohit-hazra">
+  <img src="https://img.shields.io/badge/View_Full_GitHub_Activity-181717?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
 
 </div>
+
 
 ---
 
