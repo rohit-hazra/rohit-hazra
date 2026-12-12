@@ -271,15 +271,6 @@ A personal portfolio website showcasing my skills, projects, experience, and dev
 
 <div align="center">
 
-<!-- CONTRIBUTION OVERVIEW -->
-<a href="https://github.com/rohit-hazra">
-<img width="100%"
-src="https://github-readme-activity-graph.vercel.app/graph?username=rohit-hazra&bg_color=0D1117&color=22D3EE&line=7C3AED&point=FFFFFF&area=true&area_color=7C3AED&hide_border=true&custom_title=Contribution%20Activity"
-alt="Contribution Activity Graph"/>
-</a>
-
-<br/><br/>
-
 <!-- CONTRIBUTION STREAK -->
 <img width="49%"
 src="https://streak-stats.demolab.com?user=rohit-hazra&theme=tokyonight&hide_border=true&background=0D1117&ring=7C3AED&fire=06B6D4&currStreakLabel=22D3EE"
