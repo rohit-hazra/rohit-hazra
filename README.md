@@ -44,7 +44,7 @@ Hi! I'm **Rohit Hazra**, a Computer Science and Engineering student passionate a
 - 🌱 Exploring new technologies and improving my development skills
 - 🤝 Interested in collaborating on meaningful software projects
 
-**🌐 Portfolio:** [Explore My Portfolio](https://portfolio-six-gilt-m971jn1qu5.vercel.app/)
+**🌐 Portfolio:** [Explore My Portfolio]([https://rohit-hazra.vercel.app/])
 
 **📍 Location:** Odisha, India
 
