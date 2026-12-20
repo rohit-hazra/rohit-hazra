@@ -283,12 +283,12 @@ alt="Top Languages"/>
 
 <br/><br/>
 
-<!-- GITHUB CONTRIBUTION GRAPH -->
+<!-- GITHUB CONTRIBUTION ACTIVITY GRAPH -->
 <p align="center">
   <img
-    src="https://github-readme-activity-graph.vercel.app/graph?username=rohit-hazra&bg_color=0d1117&color=7C3AED&line=7C3AED&point=C4B5FD&area=true&hide_border=true"
-    width="90%"
-    alt="Rohit Hazra's GitHub Contribution Activity"
+    src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=rohit-hazra&bg_color=0d1117&color=7C3AED&line=7C3AED&point=C4B5FD&area=true&hide_border=true"
+    width="85%"
+    alt="Rohit Hazra's GitHub Activity Graph"
   />
 </p>
 
