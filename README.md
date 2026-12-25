@@ -49,8 +49,8 @@ Hi! I'm **Rohit Hazra**, a Computer Science and Engineering student passionate a
 <br/><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Page%20facing%20up/3D/page_facing_up_3d.png" width="80" height="80" alt="" />
 <h3>ResumeForge</h3>
 <p>An AI-powered resume builder that helps users create and customize professional resumes through an intuitive interface.</p>
-<p><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" height="34" alt="Tech used" /></p>
-<p><a href="https://github.com/rohit-hazra/ResumeForge"><b>View repository</b></a></p>
+<p><img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" height="34" alt="Tech used" /></p>
+<p><a href="https://github.com/rohit-hazra/ResumeForge"><b>View repository</b></a> &nbsp; <a href="https://resume-forge-peach.vercel.app/"><b>Live demo</b></a></p>
 </td>
 </tr>
 <tr>
@@ -58,7 +58,7 @@ Hi! I'm **Rohit Hazra**, a Computer Science and Engineering student passionate a
 <br/><img src="https://raw.githubusercontent.com/microsoft/fluentui-emoji/main/assets/Money%20bag/3D/money_bag_3d.png" width="80" height="80" alt="" />
 <h3>ExpenseFlow</h3>
 <p>A personal expense manager for tracking transactions and understanding spending patterns through visual reports (Chart.js).</p>
-<p><img src="https://skillicons.dev/icons?i=react,vite,tailwind&theme=dark" height="34" alt="Tech used" /></p>
+<p><img src="https://skillicons.dev/icons?i=mongodb,express,react,nodejs&theme=dark" height="34" alt="Tech used" /></p>
 <p><a href="https://github.com/rohit-hazra/ExpenseFlow"><b>View repository</b></a></p>
 </td>
 <td width="50%" align="center" valign="top">
